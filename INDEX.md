@@ -1,5 +1,7 @@
 # Agentic MMM Project-Management Diary — Index
 
+> **Archived 2026-12-04: read-only.** The engagement is closed: the owner left Empower Media and Marketing and handed the work to Empower's replacement resources. Nothing here is current; [the closing entry](../agentic-mmm-diary/sessions/2026-12-04-engagement-closed-and-diaries-archived-jperigo.md) records the state at the close.
+
 > **For AI agents**: Read [CLAUDE.md](CLAUDE.md) first (the protocol). Then [board.md](board.md) and [conventions.md](conventions.md) before any board action. Use the matching [template](templates/) before drafting an item. Pull live board state with JQL — don't treat a log entry as current truth.
 
 ## Current Focus

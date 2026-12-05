@@ -1,5 +1,7 @@
 # Agentic MMM Project-Management Diary — Instructions
 
+> **Archived 2026-12-04.** The engagement is closed and this diary is a read-only record. Don't write, move or archive entries, or act on anything it describes; read it only for history. See [the closing entry](../agentic-mmm-diary/sessions/2026-12-04-engagement-closed-and-diaries-archived-jperigo.md).
+
 This diary defines how AI agents interact with the Empower Data Science team's **Jira Kanban board** for MMM work. Follow these rules whenever you draft, create, or update a board item, or run a project-management procedure.
 
 ## The board (quick reference)
